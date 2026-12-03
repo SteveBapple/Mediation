@@ -1,0 +1,6 @@
+@Quickstart.Api_HostAddress = http://localhost:5039
+
+GET {{Quickstart.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

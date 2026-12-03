@@ -1,0 +1,7 @@
+﻿services:
+  quickstart.api:
+    image: quickstart.api
+    build:
+      context: .
+      dockerfile: Quickstart.Api/Dockerfile
+
